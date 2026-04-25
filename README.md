@@ -1,3 +1,19 @@
+
+## 📊 GitHub Stats  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ashishghanghas&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashishghanghas&theme=tokyonight" />
+</p>
+
+---
+
+## 🌐 Connect With Me  
+
+<p align="center">
+  <a href="www.linkedin.com/in/ashishghanghas">LinkedIn</a> •
+</p>
+
 <h1 align="center">Hi 👋, I'm Ashish Ghanghas</h1>
 <h3 align="center">Full Stack Web Developer | BCA Final Year Student</h3>
 
@@ -64,18 +80,3 @@ A passionate **Full Stack Web Developer** who loves turning ideas into real-worl
 > I don’t just write code — I build experiences 🚀  
 
 ---
-
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashishghanghas&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashishghanghas&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Connect With Me  
-
-<p align="center">
-  <a href="www.linkedin.com/in/ashishghanghas">LinkedIn</a> •
-</p>
